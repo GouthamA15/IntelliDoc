@@ -1,0 +1,1 @@
+AI-powered Document Checker built with Next.js, Supabase, and Gemini. Upload and compare PDFs, DOCX, and TXT files, extract inner text, detect contradictions, and generate detailed reports with a clean dashboard.
